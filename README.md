@@ -72,7 +72,7 @@ xAI is an AI research lab founded by Elon Musk. The xAI API exposes Grok foundat
 
 Everything profiled for xAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xai/](https://apis.io/providers/xai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (19)
 
 - [xAI Api Key API](https://apis.io/apis/xai/xai-api-key-api/) — The Api Key API from xAI — 1 operation(s) for api key.
 - [xAI Chat API](https://apis.io/apis/xai/xai-chat-api/) — The Chat API from xAI — 2 operation(s) for chat.
@@ -91,16 +91,19 @@ Everything profiled for xAI is published on APIs.io rather than in this reposito
 - [xAI Tokenize Text API](https://apis.io/apis/xai/xai-tokenize-text-api/) — The Tokenize Text API from xAI — 1 operation(s) for tokenize text.
 - [xAI Video Generation Models API](https://apis.io/apis/xai/xai-video-generation-models-api/) — The Video Generation Models API from xAI — 2 operation(s) for video generation models.
 - [xAI Videos API](https://apis.io/apis/xai/xai-videos-api/) — The Videos API from xAI — 4 operation(s) for videos.
+- [xAI Me API](https://apis.io/apis/xai/xai-me-api/) — The Me API from xAI, for me.
+- [xAI Skills API](https://apis.io/apis/xai/xai-skills-api/) — The Skills API from xAI, for skills.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [xAI Realtime WebSocket APIs](https://apis.io/asyncapis/xai/xai-asyncapi/)
+- [Xai Webhooks](https://apis.io/asyncapis/xai/xai-webhooks/)
 
 #### Event channels (5)
 
@@ -122,7 +125,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Xai Agentic Access](https://apis.io/agentic-access/xai/xai-agentic-access/)
+- [xAI Agentic Access](https://apis.io/agentic-access/xai/xai-agentic-access/)
+
+#### JSON Schema (40)
+
+The data models the API reads and writes.
+
+- [ApiKey](https://apis.io/schemas/xai/xai-api-key/)
+- [ChatRequest](https://apis.io/schemas/xai/xai-chat-request/)
+- [ChatResponse](https://apis.io/schemas/xai/xai-chat-response/)
+- [CompleteRequest](https://apis.io/schemas/xai/xai-complete-request/)
+- [CompleteResponse](https://apis.io/schemas/xai/xai-complete-response/)
+- [DeleteFileResponse](https://apis.io/schemas/xai/xai-delete-file-response/)
+- [DeleteStoredCompletionResponse](https://apis.io/schemas/xai/xai-delete-stored-completion-response/)
+- [EditImageRequest](https://apis.io/schemas/xai/xai-edit-image-request/)
+- [EditVideoRequest](https://apis.io/schemas/xai/xai-edit-video-request/)
+- [EmbeddingModel](https://apis.io/schemas/xai/xai-embedding-model/)
+- [EmbeddingRequest](https://apis.io/schemas/xai/xai-embedding-request/)
+- [EmbeddingResponse](https://apis.io/schemas/xai/xai-embedding-response/)
+- [ExtendVideoRequest](https://apis.io/schemas/xai/xai-extend-video-request/)
+- [File](https://apis.io/schemas/xai/xai-file/)
+- [GenerateImageRequest](https://apis.io/schemas/xai/xai-generate-image-request/)
+- [GenerateVideoRequest](https://apis.io/schemas/xai/xai-generate-video-request/)
+- [GeneratedImageResponse](https://apis.io/schemas/xai/xai-generated-image-response/)
+- [ImageGenerationModel](https://apis.io/schemas/xai/xai-image-generation-model/)
+- [LanguageModel](https://apis.io/schemas/xai/xai-language-model/)
+- [ListEmbeddingModelsResponse](https://apis.io/schemas/xai/xai-list-embedding-models-response/)
+- [ListFilesResponse](https://apis.io/schemas/xai/xai-list-files-response/)
+- [ListImageGenerationModelsResponse](https://apis.io/schemas/xai/xai-list-image-generation-models-response/)
+- [ListLanguageModelsResponse](https://apis.io/schemas/xai/xai-list-language-models-response/)
+- [ListModelsResponse](https://apis.io/schemas/xai/xai-list-models-response/)
+- [ListVideoGenerationModelsResponse](https://apis.io/schemas/xai/xai-list-video-generation-models-response/)
+- …and 15 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xai Context](https://apis.io/jsonld/xai/xai-context/)
 
 #### Collections (2)
 
@@ -131,38 +171,61 @@ Postman and Open Collection request collections.
 - [xAI's REST API](https://apis.io/collections/xai/open-xai/)
 - [xAI's REST v1 API](https://apis.io/collections/xai/open-xai-v1-api/)
 
-#### Governance rules (1)
+#### Overlays (17)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [xAI Api Key Api Phrasing Overlay](https://apis.io/overlays/xai/xai-api-key-api-phrasing-overlay/)
+- [xAI Chat Api Phrasing Overlay](https://apis.io/overlays/xai/xai-chat-api-phrasing-overlay/)
+- [xAI Complete Api Phrasing Overlay](https://apis.io/overlays/xai/xai-complete-api-phrasing-overlay/)
+- [xAI Completions Api Phrasing Overlay](https://apis.io/overlays/xai/xai-completions-api-phrasing-overlay/)
+- [xAI Documents Api Phrasing Overlay](https://apis.io/overlays/xai/xai-documents-api-phrasing-overlay/)
+- [xAI Embedding Models Api Phrasing Overlay](https://apis.io/overlays/xai/xai-embedding-models-api-phrasing-overlay/)
+- [xAI Embeddings Api Phrasing Overlay](https://apis.io/overlays/xai/xai-embeddings-api-phrasing-overlay/)
+- [xAI Files Api Phrasing Overlay](https://apis.io/overlays/xai/xai-files-api-phrasing-overlay/)
+- [xAI Image Generation Models Api Phrasing Overlay](https://apis.io/overlays/xai/xai-image-generation-models-api-phrasing-overlay/)
+- [xAI Images Api Phrasing Overlay](https://apis.io/overlays/xai/xai-images-api-phrasing-overlay/)
+- [xAI Language Models Api Phrasing Overlay](https://apis.io/overlays/xai/xai-language-models-api-phrasing-overlay/)
+- [xAI Messages Api Phrasing Overlay](https://apis.io/overlays/xai/xai-messages-api-phrasing-overlay/)
+- [xAI Models Api Phrasing Overlay](https://apis.io/overlays/xai/xai-models-api-phrasing-overlay/)
+- [xAI Responses Api Phrasing Overlay](https://apis.io/overlays/xai/xai-responses-api-phrasing-overlay/)
+- [xAI Tokenize Text Api Phrasing Overlay](https://apis.io/overlays/xai/xai-tokenize-text-api-phrasing-overlay/)
+- [xAI Video Generation Models Api Phrasing Overlay](https://apis.io/overlays/xai/xai-video-generation-models-api-phrasing-overlay/)
+- [xAI Videos Api Phrasing Overlay](https://apis.io/overlays/xai/xai-videos-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [xAI — asyncapi rules](https://apis.io/rules/xai/xai-asyncapi-spectral-rules/)
+- [xAI API Rules](https://apis.io/rules/xai/xai-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Xai Authentication](https://apis.io/security/xai/xai-authentication/)
-- [Xai Domain Security](https://apis.io/security/xai/xai-domain-security/)
-- [Xai Trust Center](https://apis.io/security/xai/xai-trust-center/)
-- [Xai Vulnerability Disclosure](https://apis.io/security/xai/xai-vulnerability-disclosure/)
+- [xAI Authentication](https://apis.io/security/xai/xai-authentication/)
+- [xAI Domain Security](https://apis.io/security/xai/xai-domain-security/)
+- [xAI Trust Center](https://apis.io/security/xai/xai-trust-center/)
+- [xAI Vulnerability Disclosure](https://apis.io/security/xai/xai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Xai Plans Pricing](https://apis.io/plans/xai/xai-plans-pricing/)
+- [xAI Plans Pricing](https://apis.io/plans/xai/xai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Xai Rate Limits](https://apis.io/rate-limits/xai/xai-rate-limits/)
+- [xAI Rate Limits](https://apis.io/rate-limits/xai/xai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Xai Finops](https://apis.io/finops/xai/xai-finops/)
+- [xAI Finops](https://apis.io/finops/xai/xai-finops/)
 
 ## Where to find this API
 
@@ -170,23 +233,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://x.ai/)
 - [Documentation](https://docs.x.ai/)
+- [Getting started](https://docs.grok.com/developers/quickstart)
+- [API reference](https://docs.grok.com/overview)
+- [Pricing](https://x.ai/pricing)
+- [Support](https://spacexsi.com/legal/help-center/non-consensual-intimate-content)
 - [Blog](https://x.ai/news)
+- [Security](https://spacexsi.com/security)
+- [Compliance](https://spacexsi.com/security)
+- [Terms of service](https://x.ai/terms-of-service)
+- [Privacy policy](https://spacexsi.com/legal/privacy-policy)
 - [GitHub](https://github.com/xai-org)
+- [Status](https://status.x.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 32.8** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 32.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 51.2 |
+| Contract quality | 53.1 |
 | Contract governance | 11.4 |
-| Operational transparency | 21.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 34.6** — agent-ready
+**Agent readiness 39.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -199,18 +271,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.9** — AI & Biometrics
 
