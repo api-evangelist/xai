@@ -127,7 +127,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [xAI Agentic Access](https://apis.io/agentic-access/xai/xai-agentic-access/)
 
-#### JSON Schema (40)
+#### JSON Schema (45)
 
 The data models the API reads and writes.
 
@@ -138,6 +138,7 @@ The data models the API reads and writes.
 - [CompleteResponse](https://apis.io/schemas/xai/xai-complete-response/)
 - [DeleteFileResponse](https://apis.io/schemas/xai/xai-delete-file-response/)
 - [DeleteStoredCompletionResponse](https://apis.io/schemas/xai/xai-delete-stored-completion-response/)
+- [DeletedSkill](https://apis.io/schemas/xai/xai-deleted-skill/)
 - [EditImageRequest](https://apis.io/schemas/xai/xai-edit-image-request/)
 - [EditVideoRequest](https://apis.io/schemas/xai/xai-edit-video-request/)
 - [EmbeddingModel](https://apis.io/schemas/xai/xai-embedding-model/)
@@ -148,15 +149,14 @@ The data models the API reads and writes.
 - [GenerateImageRequest](https://apis.io/schemas/xai/xai-generate-image-request/)
 - [GenerateVideoRequest](https://apis.io/schemas/xai/xai-generate-video-request/)
 - [GeneratedImageResponse](https://apis.io/schemas/xai/xai-generated-image-response/)
+- [GetMeResponse](https://apis.io/schemas/xai/xai-get-me-response/)
 - [ImageGenerationModel](https://apis.io/schemas/xai/xai-image-generation-model/)
 - [LanguageModel](https://apis.io/schemas/xai/xai-language-model/)
 - [ListEmbeddingModelsResponse](https://apis.io/schemas/xai/xai-list-embedding-models-response/)
 - [ListFilesResponse](https://apis.io/schemas/xai/xai-list-files-response/)
 - [ListImageGenerationModelsResponse](https://apis.io/schemas/xai/xai-list-image-generation-models-response/)
 - [ListLanguageModelsResponse](https://apis.io/schemas/xai/xai-list-language-models-response/)
-- [ListModelsResponse](https://apis.io/schemas/xai/xai-list-models-response/)
-- [ListVideoGenerationModelsResponse](https://apis.io/schemas/xai/xai-list-video-generation-models-response/)
-- …and 15 more published on APIs.io
+- …and 20 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -231,7 +231,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://x.ai/)
+- [Website](https://spacexsi.com/)
 - [Documentation](https://docs.x.ai/)
 - [Getting started](https://docs.grok.com/developers/quickstart)
 - [API reference](https://docs.grok.com/overview)
